@@ -1,1 +1,1 @@
-## What did the traffic light say to the car as it passed? "Don't look I'm changing!"
+## Why did the girl smear peanut butter on the road? To go with the traffic jam.
