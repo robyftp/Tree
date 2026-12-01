@@ -1,1 +1,1 @@
-## Why did the girl smear peanut butter on the road? To go with the traffic jam.
+## I thought about going on an all-almond diet. But that's just nuts.
