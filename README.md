@@ -1,1 +1,1 @@
-## I thought about going on an all-almond diet. But that's just nuts.
+## Why was the robot angry? Because someone kept pressing his buttons!
