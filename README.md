@@ -1,1 +1,1 @@
-## What’s brown and sounds like a bell? Dung!
+## Is the pool safe for diving? It deep ends.
