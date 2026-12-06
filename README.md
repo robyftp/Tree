@@ -1,1 +1,1 @@
-## Don't tell secrets in corn fields. Too many ears around.
+## When do doctors get angry? When they run out of patients.
