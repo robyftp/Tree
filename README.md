@@ -1,1 +1,1 @@
-## When do doctors get angry? When they run out of patients.
+## People are making apocalypse jokes like there’s no tomorrow.
