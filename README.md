@@ -1,1 +1,1 @@
-## Why do trees seem suspicious on sunny days? Dunno, they're just a bit shady.
+## I was in an 80's band called the prevention. We were better than the cure.
