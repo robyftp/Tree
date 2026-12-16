@@ -1,1 +1,1 @@
-## What's brown and sticky? A stick.
+## What's blue and not very heavy?  Light blue.
