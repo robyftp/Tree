@@ -1,2 +1,2 @@
-## Why did the cookie cry?
-## Because his mother was a wafer so long
+## Q: What did the spaghetti say to the other spaghetti?
+## A: Pasta la vista, baby!
