@@ -1,1 +1,1 @@
-## Why is it so windy inside an arena? All those fans.
+## What did one wall say to the other wall? I'll meet you at the corner!
