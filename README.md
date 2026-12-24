@@ -1,1 +1,1 @@
-## I was going to learn how to juggle, but I didn't have the balls.
+## Two parrots are sitting on a perch. One turns to the other and asks, "do you smell fish?"
