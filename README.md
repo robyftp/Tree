@@ -1,1 +1,1 @@
-## Two parrots are sitting on a perch. One turns to the other and asks, "do you smell fish?"
+## What do you get when you cross a rabbit with a water hose? Hare spray.
