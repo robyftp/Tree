@@ -1,1 +1,1 @@
-## Mountains aren't just funny, they are hill areas
+## Did you hear about the kidnapping at school? It's ok, he woke up.
