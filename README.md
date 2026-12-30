@@ -1,1 +1,1 @@
-## Leather is great for sneaking around because it's made of hide.
+## What do you call someone with no nose? Nobody knows.
