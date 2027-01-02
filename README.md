@@ -1,1 +1,1 @@
-## What animal is always at a game of cricket? A bat.
+## Why are ghosts bad liars? Because you can see right through them!
