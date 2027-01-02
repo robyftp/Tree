@@ -1,1 +1,1 @@
-## Why do cows wear bells? Because their horns don't work.
+## What animal is always at a game of cricket? A bat.
